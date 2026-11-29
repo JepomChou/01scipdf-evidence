@@ -1,0 +1,3 @@
+# Preferred PDF engine. The evaluation runtime should use its preinstalled tools.
+# Local development was tested with PyMuPDF 2.2.
+PyMuPDF>=1.24,<3
