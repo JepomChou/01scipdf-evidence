@@ -1,2 +1,2 @@
-https://github.com/JepomChou/scipdf-evidence
+https://github.com/JepomChou/01scipdf-evidence
 SKILL.md
