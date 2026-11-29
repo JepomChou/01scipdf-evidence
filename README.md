@@ -124,4 +124,4 @@ python3 dev/run_all.py
 
 图片型表格尚不能从 OCR 自动恢复可靠单元格拓扑；复杂绕图、跨栏插图、无编号标题、多行公式和私用区字形仍需视觉复核。真实论文中的表格检测可能包含候选或回退结构，应查看 `review_flags` 和 `errors`，不得只按表格数量判断质量。重复运行稳定性不等于内容正确性。
 
-修改解析规则时，应重新运行全部回归，并至少增加一个能触发旧错误的匿名或自造样例；不得用正式测试答案作为开发资源。公开仓库为 [JepomChou/scipdf-evidence](https://github.com/JepomChou/scipdf-evidence)，提交根目录的 `GITHUB_URL.txt` 指定仓库和 `SKILL.md` 入口。
+修改解析规则时，应重新运行全部回归，并至少增加一个能触发旧错误的匿名或自造样例；不得用正式测试答案作为开发资源。公开仓库为 [JepomChou/01scipdf-evidence](https://github.com/JepomChou/01scipdf-evidence)，提交根目录的 `GITHUB_URL.txt` 指定仓库和 `SKILL.md` 入口。
